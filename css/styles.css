@@ -1,0 +1,170 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: lab(0.73% -0.23 -1.79);
+  color: #333;
+  padding: 20px;
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color:hsl(180, 65%, 58%);
+}
+
+/* Formulário */
+form {
+  background: hsl(180, 65%, 58%);
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Agrupamento de campos */
+.linha-formulario {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+/* Campos individuais */
+form input[name="titulo"] {
+  width: 50%;
+}
+
+form input[name="data"] {
+  width: 25%;
+}
+
+form input[name="descricao"] {
+  width: 100%;
+}
+
+form select[name="prioridade"] {
+  width: 25%;
+}
+
+form input,
+form select {
+  padding: 10px;
+  border: 1px solid #acd755;
+  border-radius: 5px;
+}
+
+/* Botão */
+form button {
+  background: #4CAF50;
+  color: white;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 5px;
+}
+
+form button:hover {
+  background: #45a049;
+}
+
+/* Resumo */
+#resumo {
+  display: flex;
+  justify-content: space-around;
+  background: #fff;
+  padding: 15px;
+  max-width: 600px;
+  margin: 0 auto 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Quadro de tarefas */
+#quadroTarefas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Colunas */
+.coluna {
+  flex: 1;
+  min-width: 300px;
+  max-width: 400px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.coluna h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+/* Lista de tarefas */
+.coluna ul {
+  list-style: none;
+  padding: 0;
+}
+
+.coluna li {
+  background: #e9f5ff;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+.coluna li button {
+  padding: 6px 10px;
+  margin-top: 6px;
+  margin-right: 6px;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+}
+
+.coluna li button:nth-of-type(1) {
+  background: #2196f3;
+}
+
+.coluna li button:nth-of-type(2) {
+  background: #f44336;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  #quadroTarefas {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .linha-formulario {
+    flex-direction: column;
+  }
+
+  form input[name="titulo"],
+  form input[name="data"],
+  form input[name="descricao"],
+  form select[name="prioridade"] {
+    width: 100%;
+  }
+}
